@@ -1,0 +1,1 @@
+Routers: Routers work directly with viewsets to automatically generate URL patterns for us.
